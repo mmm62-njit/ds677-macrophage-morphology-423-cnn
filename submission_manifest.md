@@ -10,7 +10,7 @@ Report PDF: https://github.com/mmm62-njit/ds677-macrophage-morphology-423-cnn/bl
 
 The public repository is hosted under the author's personal GitHub account because the DS 677 organization was not available as a repository owner. Its root contains the report PDF, presentation slides, primary CNN source, requirements, README, this manifest, and a complete source archive. The source archive preserves the project's folder structure and includes the demo, report assets, aggregate results, and Wulver scripts and logs. Private feature rows, event-level predictions, and the narrated video are excluded from GitHub.
 
-GitHub issue [#1](https://github.com/mmm62-njit/ds677-macrophage-morphology-423-cnn/issues/1) requests review and tags the verified instructor account, @ikoutis. The grader's GitHub handle was not available, so the grader is mentioned in the issue body but is not tagged. The repository currently has one publication commit. Its history does not demonstrate a meaningful commit for each project week, and no historical commits were invented.
+GitHub issue [#1](https://github.com/mmm62-njit/ds677-macrophage-morphology-423-cnn/issues/1) requests review and tags the verified instructor account, @ikoutis. The grader's GitHub handle was not available, so the grader is mentioned in the issue body but is not tagged. The repository history does not demonstrate a meaningful commit for each project week, and no historical commits were invented.
 
 ## Project summary
 
