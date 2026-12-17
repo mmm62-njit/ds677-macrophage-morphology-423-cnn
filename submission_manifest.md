@@ -8,7 +8,7 @@ Report PDF: https://github.com/mmm62-njit/ds677-macrophage-morphology-423-cnn/bl
 
 ## Published materials
 
-The public repository is hosted under the author's personal GitHub account because the DS 677 organization was not available as a repository owner. Its root contains the report PDF, presentation slides, primary CNN source, requirements, README, this manifest, and a complete source archive. The source archive preserves the project's folder structure and includes the demo, report assets, aggregate results, and Wulver scripts and logs. Private feature rows, event-level predictions, and the narrated video are excluded from GitHub.
+The public repository is hosted under the author's personal GitHub account because the DS 677 organization was not available as a repository owner. Its root contains the report PDF, presentation slides, the live 13–14-minute speaker script, primary CNN source, requirements, README, this manifest, and a complete source archive. The source archive preserves the project's folder structure and includes the demo, report assets, aggregate results, and Wulver scripts and logs. Private feature rows, event-level predictions, and the narrated video are excluded from GitHub.
 
 GitHub issue [#1](https://github.com/mmm62-njit/ds677-macrophage-morphology-423-cnn/issues/1) requests review and tags the verified instructor account, @ikoutis. The grader's GitHub handle was not available, so the grader is mentioned in the issue body but is not tagged. The repository history does not demonstrate a meaningful commit for each project week, and no historical commits were invented.
 
@@ -26,4 +26,4 @@ The Canvas assignment report upload was left untouched, following the user's dir
 
 The local submission ZIP includes the narrated MP4 and synchronized captions and narration support files. These files were left unchanged and are excluded from the GitHub repository. Some of that unchanged video-support text retains an earlier instructor-confirmation sentence. The public report, slide deck, code, README, and this manifest do not claim instructor approval.
 
-The repository's personal-account location and single-commit history are visible limitations for course requirements that expect course-organization hosting or weekly commit history.
+The repository's personal-account location and commit history without demonstrated weekly cadence are visible limitations for course requirements that expect course-organization hosting or weekly commit history.
