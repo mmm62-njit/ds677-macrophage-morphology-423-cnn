@@ -9,6 +9,7 @@ This public repository contains the final report, presentation, primary CNN impl
 - [Complete project source archive](DS677_Milestone3_CNN423_Source.zip)
 - [Primary CNN implementation](cnn_423.py)
 - [Python requirements](requirements.txt)
+- [Submission status and course checklist](submission_manifest.md)
 
 The selected residual 1D CNN reached 0.4522 mean macro-F1 across five event folds. The reproduced XGBoost reference reached 0.4635. The CNN did not exceed that baseline. The report discusses source-held-out results and limitations.
 
